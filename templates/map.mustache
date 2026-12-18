@@ -1,0 +1,45 @@
+{{!
+    This file is part of Moodle - https://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <https://www.gnu.org/licenses/>.
+}}
+{{!
+    @template local_countrymap/map
+
+    Country map container. The map itself is drawn by local_countrymap/map.
+    label and chapter names are already formatted (escaped) by format_string().
+
+    Example context (json):
+    {
+        "id": "local-countrymap-abc",
+        "height": 480,
+        "label": "National chapters",
+        "configjson": "{}",
+        "showlist": true,
+        "chapters": [
+            {"name": "APOA Australia", "url": "https://example.com"}
+        ]
+    }
+}}
+<div class="local-countrymap" id="{{id}}">
+    <div class="local-countrymap-map" data-region="map" role="region" aria-label="{{{label}}}" style="height: {{height}}px;"></div>
+    <script type="application/json" data-region="config">{{{configjson}}}</script>
+    {{#showlist}}
+    <ul class="local-countrymap-list" data-region="list">
+        {{#chapters}}
+        <li>{{#url}}<a href="{{url}}">{{{name}}}</a>{{/url}}{{^url}}{{{name}}}{{/url}}</li>
+        {{/chapters}}
+    </ul>
+    {{/showlist}}
+</div>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<libraries>
+  <library>
+    <location>amd/src/leaflet.js</location>
+    <name>Leaflet</name>
+    <description>Interactive maps library.</description>
+    <version>1.9.4</version>
+    <license>BSD-2-Clause</license>
+    <repository>https://github.com/Leaflet/Leaflet</repository>
+    <copyrights>
+      <copyright>2010-2023 Vladimir Agafonkin, 2010-2011 CloudMade</copyright>
+    </copyrights>
+  </library>
+  <library>
+    <location>data/asiapac.json</location>
+    <name>Natural Earth admin-0 countries (1:50m), Asia and Oceania, simplified</name>
+    <description>Country shapes for the chapter map. Longitudes west of 0 shifted by +360 so the Pacific is contiguous.</description>
+    <version>master (downloaded 2026-12-18)</version>
+    <license>Public Domain</license>
+    <repository>https://github.com/nvkelso/natural-earth-vector</repository>
+    <copyrights>
+      <copyright>Natural Earth</copyright>
+    </copyrights>
+  </library>
+</libraries>
